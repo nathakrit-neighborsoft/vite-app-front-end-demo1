@@ -1,14 +1,15 @@
 // import { useState } from "react";
-import { QueryClient, QueryClientProvider } from "@tanstack/react-query"
+import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
+
 // import Component1 from "./components/component1.component";
 // import Component2 from "./components/component2.component";
 // import PostListComponent from "./components/post-list.component";
-import PostListTanstackQueryComponent from "./components/post-list-tanstack-query.component"
+import PostListTanstackQueryComponent from './components/post-list-tanstack-query.component';
 
 // import UiEx1Component from "./components/ui-ex1.component";
 
 // Create a client
-const queryClient = new QueryClient()
+const queryClient = new QueryClient();
 
 export default function App() {
   // const [count, setCount] = useState(0);
@@ -45,5 +46,5 @@ export default function App() {
         {/* <UiEx1Component /> */}
       </div>
     </QueryClientProvider>
-  )
+  );
 }

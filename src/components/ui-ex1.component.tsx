@@ -1,5 +1,4 @@
 // import { Button } from "@/components/ui/button";
-
 // export default function UiEx1Component() {
 //   return (
 //     <div>
@@ -8,23 +7,21 @@
 //     </div>
 //   );
 // }
-
-import { AppSidebar } from "@/components/app-sidebar"
-import { ChartAreaInteractive } from "@/components/chart-area-interactive"
-import { DataTable } from "@/components/data-table"
-import { SectionCards } from "@/components/section-cards"
-import { SiteHeader } from "@/components/site-header"
-import { SidebarInset, SidebarProvider } from "@/components/ui/sidebar"
-
-import data from "@/app/dashboard/data.json"
+import data from '@/app/dashboard/data.json';
+import { AppSidebar } from '@/components/app-sidebar';
+import { ChartAreaInteractive } from '@/components/chart-area-interactive';
+import { DataTable } from '@/components/data-table';
+import { SectionCards } from '@/components/section-cards';
+import { SiteHeader } from '@/components/site-header';
+import { SidebarInset, SidebarProvider } from '@/components/ui/sidebar';
 
 export default function UiEx1Component() {
   return (
     <SidebarProvider
       style={
         {
-          "--sidebar-width": "calc(var(--spacing) * 72)",
-          "--header-height": "calc(var(--spacing) * 12)",
+          '--sidebar-width': 'calc(var(--spacing) * 72)',
+          '--header-height': 'calc(var(--spacing) * 12)',
         } as React.CSSProperties
       }
     >
@@ -44,5 +41,5 @@ export default function UiEx1Component() {
         </div>
       </SidebarInset>
     </SidebarProvider>
-  )
+  );
 }
