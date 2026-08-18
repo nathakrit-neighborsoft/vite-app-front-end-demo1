@@ -1,10 +1,10 @@
-import { useEffect, useState } from "react";
-import type { IPost } from "../types/post.type";
+import { useEffect, useState } from "react"
+import type { IPost } from "../types/post.type"
 
 export default function PostListComponent() {
-  const [posts, setPosts] = useState<IPost[]>([]);
-  const [isError, setIsError] = useState<boolean>(false);
-  const [isLoading, setIsLoading] = useState<boolean>(false);
+  const [posts, setPosts] = useState<IPost[]>([])
+  const [isError, setIsError] = useState<boolean>(false)
+  const [isLoading, setIsLoading] = useState<boolean>(false)
 
   //for
   //while
@@ -37,34 +37,34 @@ export default function PostListComponent() {
   //Tanstack Query library to call API from server and manage state
 
   useEffect(() => {
-    const apiUrl = "https://jsonplaceholder.typicode.com/posts";
+    const apiUrl = "https://jsonplaceholder.typicode.com/posts"
 
     const fetchPosts = async () => {
-      setIsLoading(true);
-      setIsError(false);
+      setIsLoading(true)
+      setIsError(false)
       try {
-        const response = await fetch(apiUrl);
+        const response = await fetch(apiUrl)
         // throw new Error("Failed to fetch posts");
         //console.log("response>>", response);
-        const data: IPost[] = await response.json();
+        const data: IPost[] = await response.json()
         //   setPosts(data);
         setTimeout(() => {
-          setPosts(data);
-        }, 3000);
+          setPosts(data)
+        }, 3000)
       } catch (error) {
-        setIsError(true);
-        console.error("Error fetching posts>>👹:", error);
+        setIsError(true)
+        console.error("Error fetching posts>>👹:", error)
       } finally {
         setTimeout(() => {
-          setIsLoading(false);
-        }, 3000);
+          setIsLoading(false)
+        }, 3000)
 
         //   setIsLoading(false);
       }
-    };
+    }
 
-    fetchPosts();
-  }, []);
+    fetchPosts()
+  }, [])
 
   return (
     <>
@@ -81,8 +81,8 @@ export default function PostListComponent() {
               {item.id}: {item.title}
             </h2>
           </>
-        );
+        )
       })}
     </>
-  );
+  )
 }

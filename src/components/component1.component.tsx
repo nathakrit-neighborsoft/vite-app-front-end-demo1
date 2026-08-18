@@ -13,7 +13,7 @@ const Component1 = ({ count, setCount }: Component1Props) => {
       <h1>AppComponent1</h1>
 
       <br />
-      <span style={{ color: "red" }}>Count: {count}</span>
+      <span style={{ color: 'red' }}>Count: {count}</span>
       <br />
       <button onClick={handleAdd}>Add double</button>
       <hr />

@@ -1,0 +1,25 @@
+# Dependencies & Build artifacts
+node_modules
+dist
+dist-ssr
+build
+coverage
+
+# Environment & local files
+.env
+.env.*
+*.local
+
+# Tool & Editor configs / caches
+.serena
+.vscode
+.idea
+.DS_Store
+
+# Package manager locks
+bun.lock
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+README.md

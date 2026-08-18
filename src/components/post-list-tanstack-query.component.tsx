@@ -1,16 +1,16 @@
-import { useQuery } from "@tanstack/react-query";
-import type { IPost } from "../types/post.type";
+import { useQuery } from "@tanstack/react-query"
+import type { IPost } from "../types/post.type"
 
 export default function PostListTanstackQueryComponent() {
-  const apiUrl = "https://jsonplaceholder.typicode.com/posts";
+  const apiUrl = "https://jsonplaceholder.typicode.com/posts"
 
   const fetchPosts = async (): Promise<IPost[]> => {
-    const response = await fetch(apiUrl);
-    const data: IPost[] = await response.json();
-    return data;
-  };
+    const response = await fetch(apiUrl)
+    const data: IPost[] = await response.json()
+    return data
+  }
 
-  const query = useQuery({ queryKey: ["posts"], queryFn: fetchPosts });
+  const query = useQuery({ queryKey: ["posts"], queryFn: fetchPosts })
 
   // console.log("query>>", query);
 
@@ -28,8 +28,8 @@ export default function PostListTanstackQueryComponent() {
               {item.id}: {item.title}
             </h2>
           </>
-        );
+        )
       })}
     </>
-  );
+  )
 }
