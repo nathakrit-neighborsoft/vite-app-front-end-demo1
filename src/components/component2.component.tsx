@@ -13,7 +13,7 @@ export default function Component2({ count }: Props) {
 
     const handleUpdate = () => {
       if (count === 0) return;
- 
+
       if (count % 2 === 0) {
         setItem1("item count is even");
       }
